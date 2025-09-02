@@ -8,8 +8,8 @@ class Fireworks {
   offScreenCtx = null // 离屏 canvas，优化性能
   fps = 60 // 帧率控制
   fireworks = [] // 焰火数组
-  fireworkCount = 16 // 焰火数量
-  fireworkInterval = 50 // 焰火爆炸间隔💥
+  fireworkCount = 8// 焰火数量
+  fireworkInterval = 10 // 焰火爆炸间隔💥
   fireworkColors = DEFAULT_COLORS // 焰火颜色随机取值数组
   particleOptions = { // 粒子配置
     size: 20, // 几块钱的烟花
